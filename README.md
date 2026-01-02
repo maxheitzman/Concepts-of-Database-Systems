@@ -68,6 +68,21 @@ Concepts of Database Systems/
 
 **See:** [SQL HW /part2/README.md](./SQL%20HW%20/part2/README.md)
 
+### Homework 3.2: MongoDB - CampusConnect
+
+**Topic:** Implement a NoSQL document database for a social media platform using MongoDB
+
+**Key Concepts:**
+- NoSQL document database design
+- MongoDB collections and documents
+- Nested documents and arrays
+- CRUD operations in MongoDB
+- Array update operators ($addToSet, $pull, $push)
+- CSV data import
+- Querying nested fields and arrays
+
+**See:** [HW 3.2/README.md](./HW%203.2/README.md)
+
 ## 🔧 Technologies & Tools
 
 - **MySQL** - Relational database management system
@@ -138,6 +153,7 @@ Each assignment has its own README with specific setup and usage instructions:
 
 1. **SQL HW Part 1**: Set up MySQL database and run SQL scripts
 2. **SQL HW Part 2**: Install Python dependencies and run NL2SQL comparison
+3. **HW 3.2**: Set up MongoDB and run CampusConnect commands
 
 ## 📝 Notes
 
