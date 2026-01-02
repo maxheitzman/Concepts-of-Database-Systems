@@ -1,0 +1,10 @@
+reactionId,userId,postId,type,at
+r1,u:amir,p:001,like,2025-11-05T14:11:00Z
+r2,u:lena,p:001,like,2025-11-05T14:13:00Z
+r3,u:moses,p:002,like,2025-11-06T01:30:00Z
+r4,u:jada,p:001,clap,2025-11-05T14:14:00Z
+r5,u:amir,p:002,bookmark,2025-11-06T01:33:00Z
+r6,u:lena,p:002,question,2025-11-06T01:34:00Z
+r7,u:jada,p:002,like,2025-11-06T01:35:00Z
+r8,u:moses,p:001,clap,2025-11-05T14:15:00Z
+
